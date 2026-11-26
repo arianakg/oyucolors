@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FCF9F4">
+  <meta name="description" content="Cozy coloring books for adults and kids by Ariana Cholponkadyrova, a Kyrgyz designer in Chicago.">
+  <title>Oyu Colors | Coloring Books</title>
+  <link rel="icon" type="image/png" href="assets/oyu-logo-stacked.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <style>
+    :root {
+      --cream: #FCF9F4;
+      --cream-soft: #F5F2EB;
+      --charcoal: #252422;
+      --charcoal-muted: #5C5955;
+      --terra: #B8755C;
+      --terra-dark: #9E604A;
+      --line: rgba(37, 36, 34, 0.10);
+      --shadow: 0 2px 10px rgba(37, 36, 34, 0.07);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: var(--cream);
+      color: var(--charcoal);
+      font-family: "Nunito", system-ui, sans-serif;
+      font-weight: 400;
+      line-height: 1.45;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      padding: 28px 20px 40px;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 8px;
+    }
+
+    .logo {
+      display: block;
+      width: 196px;
+      height: auto;
+      margin: 0 auto 18px;
+    }
+
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.55rem;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: var(--charcoal);
+    }
+
+    .rule {
+      width: 48px;
+      height: 2px;
+      background: var(--terra);
+      border: 0;
+      margin: 14px auto 14px;
+    }
+
+    .subline {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--charcoal-muted);
+      line-height: 1.5;
+      max-width: 22.5rem;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-top: 28px;
+    }
+
+    .section-label {
+      font-family: "Nunito", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin: 0 0 12px 2px;
+    }
+
+    .card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+
+    .cover {
+      flex: 0 0 96px;
+      width: 96px;
+      background: var(--cream-soft);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(37, 36, 34, 0.10);
+    }
+
+    .cover img {
+      width: 100%;
+      height: auto;
+      display: block;
+      vertical-align: top;
+    }
+
+    .card-body {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 2px 2px 0 0;
+    }
+
+    .card h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.02rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    .aka {
+      display: block;
+      font-family: "Nunito", system-ui, sans-serif;
+      font-weight: 500;
+      font-size: 0.78rem;
+      color: var(--charcoal-muted);
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .desc {
+      font-size: 0.82rem;
+      color: var(--charcoal-muted);
+      line-height: 1.4;
+      margin-top: 6px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+      min-height: 40px;
+      padding: 8px 14px;
+      background: var(--terra);
+      color: #fff;
+      text-decoration: none;
+      font-family: "Nunito", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+      border-radius: 999px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--terra-dark);
+    }
+
+    .note {
+      font-size: 0.8rem;
+      color: var(--charcoal-muted);
+      margin: 2px 2px 0;
+      line-height: 1.45;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+
+    .ig {
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.7;
+    }
+
+    .ig a {
+      color: var(--charcoal);
+      text-decoration: none;
+    }
+
+    .ig a:hover,
+    .ig a:focus-visible {
+      color: var(--terra);
+    }
+
+    .credit {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--charcoal-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="logo" src="assets/oyu-logo.png" width="196" height="42" alt="OYU Colors">
+      <h1>Oyu Colors | Coloring Books</h1>
+      <hr class="rule">
+      <p class="subline">Cozy coloring books for adults &amp; kids by a Kyrgyz designer in Chicago</p>
+    </header>
+
+    <section aria-labelledby="adults-label">
+      <h2 class="section-label" id="adults-label">For adults</h2>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/cozy-kyrgyzstan.jpg" alt="Cover of Cozy Kyrgyzstan">
+        </div>
+        <div class="card-body">
+          <h2>Cozy Kyrgyzstan</h2>
+          <p class="desc">50 bold and easy pages of cozy Kyrgyz life, for adults, teens, and kids.</p>
+          <a class="btn" href="https://a.co/d/04TyT3Sl" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/best-teacher-ever.jpg" alt="Cover of Best Teacher Ever">
+        </div>
+        <div class="card-body">
+          <h2>Best Teacher Ever</h2>
+          <p class="desc">A funny teacher-appreciation coloring book with 50 bold and easy pages.</p>
+          <a class="btn" href="https://a.co/d/0aPpNifL" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/where-chicago-dreams.jpg" alt="Cover of Where Chicago Dreams">
+        </div>
+        <div class="card-body">
+          <h2>Where Chicago Dreams</h2>
+          <p class="desc">50 surreal Chicago coloring pages for adults and teens.</p>
+          <a class="btn" href="https://a.co/d/0hSU8oJh" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/where-snow-leopards-dream.jpg" alt="Cover of Where Snow Leopards Dream">
+        </div>
+        <div class="card-body">
+          <h2>Where Snow Leopards Dream</h2>
+          <p class="desc">50 surreal Kyrgyz-pattern coloring pages for adults and teens.</p>
+          <a class="btn" href="https://a.co/d/05JBHHRW" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/where-clocks-melt.jpg" alt="Cover of Where Clocks Melt and Whales Fly">
+        </div>
+        <div class="card-body">
+          <h2>Where Clocks Melt and Whales Fly</h2>
+          <p class="desc">50 surreal coloring pages for adults and teens.</p>
+          <a class="btn" href="https://a.co/d/0gsriai3" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/where-snowflakes-dream.jpg" alt="Cover of Where Snowflakes Dream">
+        </div>
+        <div class="card-body">
+          <h2>Where Snowflakes Dream</h2>
+          <p class="desc">50 surreal Christmas coloring pages for adults and teens.</p>
+          <a class="btn" href="https://a.co/d/0iXaBCLK" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="kids-label">
+      <h2 class="section-label" id="kids-label">For kids</h2>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/mark-and-mia.jpg" alt="Cover of Mark and Mia’s Christmas Star">
+        </div>
+        <div class="card-body">
+          <h2>Mark and Mia’s Christmas Star</h2>
+          <p class="desc">A Christmas story about sibling love, with bonus coloring pages. For ages 3–8.</p>
+          <a class="btn" href="https://a.co/d/0a34bnwB" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+
+      <p class="note">Cozy Kyrgyzstan, in the section above, is also made for kids.</p>
+    </section>
+
+    <section aria-labelledby="other-label">
+      <h2 class="section-label" id="other-label">Other books</h2>
+
+      <article class="card">
+        <div class="cover">
+          <img src="assets/truckers-handbook.jpg" alt="Cover of The U.S. Trucker’s Handbook">
+        </div>
+        <div class="card-body">
+          <h2>The U.S. Trucker’s Handbook</h2>
+          <span class="aka">Справочник дальнобойщика в США</span>
+          <p class="desc">An English–Russian and Russian–English dictionary and phrasebook for truck drivers.</p>
+          <a class="btn" href="https://a.co/d/0fdZulHt" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p class="ig">
+        Instagram
+        <a href="https://www.instagram.com/oyucolors/">@oyucolors</a>
+        ·
+        <a href="https://www.instagram.com/arishakg/">@arishakg</a>
+      </p>
+      <p class="credit">Design by Ariana Cholponkadyrova</p>
+    </footer>
+  </div>
+</body>
+</html>
